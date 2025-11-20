@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 packages = ["src/mcp_vertexai_search"]
 
 [project]
-name = "mcp-vertexai-search"
+name = "iflow-mcp_mcp-vertexai-search"
 version = "0.1.0"
 authors = [{ name = "ubie" }]
 readme = "README.md"

@@ -1,0 +1,21 @@
+# MCP Server
+server:
+  name: document-server
+
+# Vertex AI Model
+model:
+  model_name: models/gemini-1.5-flash-002
+  project_id: test-project-id
+  location: us-central1
+  impersonate_service_account: null
+  generate_content_config:
+    temperature: 0.7
+    top_p: 0.95
+
+# Vertex AI Data Store
+data_stores:
+  - project_id: test-project-id
+    location: us
+    datastore_id: test-datastore-id
+    tool_name: test-search
+    description: Test search tool for document retrieval
